@@ -11,7 +11,7 @@ This project aims to deploy a blog application written with the Django Framework
 
 ## ❓ Problem Statement
 
-- 🏗️ A blog application has been developed to be hosted within an isolated VPC environment. Once the application is completed, it needs to be deployed to a production-grade AWS infrastructure.
+- 🏗️ A blog application has been developed to be hosted within an isolated VPC environment. Once the application is completed, it needs to be deployed to a production-like AWS infrastructure.
 - 📂 The application allows users to create blog posts. User data is stored in an RDS (MySQL) database, while media files are uploaded to S3 and tracked using DynamoDB.
 - 🌍 The web application must be securely accessible via browser.
 - 🔁 The project files are pushed to GitHub and pulled into AWS instances for deployment.
